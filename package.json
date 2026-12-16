@@ -1,0 +1,13 @@
+{
+  "name": "cse482-cypress-e2e",
+  "version": "1.0.0",
+  "description": "CSE482 Automated Software Testing - Part B: Cypress E2E Testing",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  }
+}
